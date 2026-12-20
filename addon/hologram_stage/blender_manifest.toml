@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "hologram_stage"
+version = "0.2.0"
+name = "Hologram Stage"
+tagline = "Animated key scenes for Looking Glass displays"
+maintainer = "Far Gradient Inc."
+type = "add-on"
+
+# Only tested on 5.3; lower this after running the test suite on an older release.
+blender_version_min = "5.3.0"
+license = ["SPDX:GPL-3.0-or-later"]
+platforms = ["macos-arm64"]
+
+[permissions]
+network = "Talks to Looking Glass Bridge running on this computer"
+files = "Writes rendered views, quilt frames, and quilt videos"

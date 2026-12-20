@@ -1,0 +1,17 @@
+[package]
+name = "lkgcore"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "View geometry, depth budget, quilt composition, and Bridge link for Looking Glass displays"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+png = "0.17"
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true

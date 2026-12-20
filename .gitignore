@@ -1,0 +1,7 @@
+core/target/
+addon/hologram_stage/bin/
+out/
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
